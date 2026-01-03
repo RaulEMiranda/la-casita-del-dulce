@@ -1,0 +1,453 @@
+🏠 1. HOME / INICIO (página principal)
+Objetivo: Cautivar al visitante y dirigirlo a hacer un pedido
+Secciones:
+1.1 Hero Section (Encabezado principal)
+
+Título llamativo: "La Casita del Dulce - Endulzando Lima desde el corazón"
+Subtítulo: Breve descripción de lo que hacen
+CTA principal: "Ver Catálogo" y "Hacer Pedido"
+Imagen de fondo: Collage de sus mejores productos
+Badge destacado: "Entrega a domicilio" o "Pedidos por WhatsApp"
+
+1.2 Productos Destacados
+
+Grid con 6-8 productos más vendidos
+Cada card con:
+
+Foto del producto
+Nombre
+Precio
+Botón "Pedir por WhatsApp"
+Badge de categoría (Tortas, Bocaditos, Postres)
+
+
+
+1.3 Categorías Principales
+
+Cards visuales con las categorías:
+
+🎂 Tortas & Pasteles
+🍪 Bocaditos & Galletas
+🍮 Postres Peruanos
+🧁 Cupcakes & Muffins
+🎉 Tortas Personalizadas
+🍰 Tortas Temáticas
+
+
+
+1.4 ¿Por qué elegirnos?
+
+3-4 cards con beneficios:
+
+✨ Ingredientes frescos y naturales
+👩‍🍳 Recetas tradicionales peruanas
+🚚 Entrega a domicilio en Lima
+💝 Atención personalizada
+⏰ Pedidos con 24-48hrs de anticipación
+
+
+
+1.5 Promociones Actuales
+
+Banner rotativo con:
+
+Promoción del mes
+Descuentos por cantidad
+Combos especiales
+
+
+
+1.6 Testimonios (Mini versión)
+
+3 testimonios destacados con foto
+Link a la página completa de testimonios
+
+1.7 CTA Final
+
+"¿Lista para endulzar tu celebración?"
+Botón grande a WhatsApp
+Horarios de atención
+
+
+📖 2. CATÁLOGO (con Turn.js)
+Objetivo: Mostrar todos los productos de forma atractiva e interactiva
+Secciones:
+2.1 Hero del Catálogo
+
+Título: "Nuestro Catálogo"
+Barra de búsqueda
+Filtros rápidos (categorías, precio)
+
+2.2 Filtros Laterales/Superior
+
+Por categoría:
+
+Tortas Clásicas
+Tortas Personalizadas
+Postres Peruanos (Suspiro, Mazamorra, Arroz con leche)
+Bocaditos (Alfajores, King Kong, Panetón)
+Cupcakes
+Galletas
+Cheesecakes
+Tortas de Chocolate
+Tortas de Frutas
+
+
+Por precio: < S/30, S/30-S/60, > S/60
+Por ocasión: Cumpleaños, Bodas, Baby Shower, Graduación
+
+2.3 Vista de Catálogo Interactivo (Turn.js)
+
+Opción 1: Vista de Revista Digital
+
+Libro 3D interactivo con efecto de volteo de páginas
+Cada página = 1-2 productos
+Click en producto → Modal con detalles + botón WhatsApp
+
+
+Opción 2: Vista Grid (alternativa)
+
+Grid responsivo de productos
+Cada card incluye:
+
+Imagen en alta calidad
+Nombre del producto
+Descripción corta
+Precio
+Porciones/Tamaño
+Badge de categoría
+Botón "Consultar por WhatsApp"
+
+
+
+
+
+2.4 Modal de Producto
+Al hacer click en un producto:
+
+Galería de imágenes (si tienen varias fotos)
+Nombre completo
+Descripción detallada
+Ingredientes principales
+Precio por tamaño (personal, mediano, grande)
+Número de porciones
+Tiempo de preparación (ej: "24 horas de anticipación")
+Personalización disponible (Sí/No)
+Botón principal: "Pedir por WhatsApp" (pre-llena el mensaje)
+
+2.5 Productos Relacionados
+
+Al final de cada categoría o producto
+"También te puede gustar..."
+
+
+👩‍🍳 3. SOBRE NOSOTRAS / QUIÉNES SOMOS
+Objetivo: Generar confianza y conexión emocional
+Secciones:
+3.1 Nuestra Historia
+
+Foto de las dos emprendedoras
+Historia de cómo empezaron
+Misión y valores
+Pasión por la repostería
+
+3.2 Lo que nos hace especiales
+
+Recetas familiares
+Atención personalizada
+Proceso de elaboración
+Control de calidad
+
+3.3 Nuestro Compromiso
+
+Ingredientes frescos
+Higiene y seguridad
+Entregas puntuales
+Satisfacción garantizada
+
+3.4 Galería de Fotos
+
+Proceso de elaboración (opcional)
+Eventos donde han estado
+Clientes felices
+Behind the scenes
+
+3.5 CTA
+
+"Conoce nuestros productos"
+Link al catálogo
+
+
+📞 4. CONTACTO
+Objetivo: Facilitar múltiples formas de contacto
+Secciones:
+4.1 Información de Contacto
+
+WhatsApp: Número clickeable (link directo)
+Correo electrónico: Para pedidos grandes
+Instagram/Facebook: Links a redes sociales
+Horario de atención:
+
+Lun-Vie: 9am - 8pm
+Sábado: 9am - 6pm
+Domingo: Solo entregas programadas
+
+
+
+4.2 Formulario de Contacto (opcional)
+
+Nombre
+Teléfono
+Correo
+Tipo de consulta (Dropdown)
+Mensaje
+Botón: "Enviar consulta"
+
+4.3 Zona de Entregas
+
+Mapa interactivo de Lima (o distritos)
+Distritos donde entregan
+Costo de delivery por zona
+Tiempo estimado de entrega
+
+4.4 Preguntas antes de contactar
+
+Mini FAQ con las 5 preguntas más frecuentes
+Link a la página completa de FAQ
+
+4.5 Redes Sociales
+
+Instagram feed embebido (opcional)
+Links a todas sus redes
+
+
+🛍️ 5. CÓMO HACER PEDIDOS / PROCESO DE COMPRA
+Objetivo: Explicar claramente el proceso de pedido
+Secciones:
+5.1 Paso a Paso
+
+Elige tu producto
+
+Explora nuestro catálogo
+Selecciona el que más te guste
+
+
+Contáctanos por WhatsApp
+
+Click en el botón del producto
+O escríbenos directamente
+
+
+Personaliza tu pedido
+
+Tamaño, sabor, decoración
+Fecha y hora de entrega
+Mensaje personalizado
+
+
+Confirma tu pedido
+
+Te enviamos cotización
+Separas con adelanto del 50%
+Métodos de pago: Yape, Plin, Transferencia
+
+
+Recibe tu pedido
+
+Entrega a domicilio
+O recojo en punto acordado
+
+
+
+5.2 Tiempos de Anticipación
+
+Tortas personalizadas: 48-72 horas
+Tortas clásicas: 24 horas
+Bocaditos: 12-24 horas
+Pedidos urgentes: Consultar disponibilidad
+
+5.3 Políticas de Pedido
+
+Anticipo requerido
+Cambios y cancelaciones
+Política de reembolso
+Alergias e intolerancias
+
+5.4 Métodos de Pago
+
+Yape
+Plin
+Transferencia bancaria
+Efectivo contra entrega (según monto)
+
+5.5 Zona de Entregas y Costos
+
+Tabla con distritos y precios
+Pedido mínimo para delivery gratis
+
+
+❓ 6. PREGUNTAS FRECUENTES (FAQ)
+Objetivo: Resolver dudas comunes y reducir fricción
+Categorías:
+6.1 Sobre Pedidos
+
+¿Con cuánto tiempo debo hacer mi pedido?
+¿Cuál es el pedido mínimo?
+¿Puedo hacer cambios después de confirmar?
+¿Cómo sé si mi pedido fue confirmado?
+
+6.2 Sobre Pagos
+
+¿Qué métodos de pago aceptan?
+¿Debo pagar todo por adelantado?
+¿Dan factura o boleta?
+¿Hay descuentos por cantidad?
+
+6.3 Sobre Entregas
+
+¿A qué zonas de Lima entregan?
+¿Cuánto cuesta el delivery?
+¿Entregan en fin de semana?
+¿Puedo recoger mi pedido?
+
+6.4 Sobre Productos
+
+¿Trabajan con productos sin azúcar?
+¿Tienen opciones para diabéticos?
+¿Puedo personalizar cualquier torta?
+¿Cuánto dura el producto?
+¿Cómo conservo mi torta?
+
+6.5 Sobre Alergias
+
+¿Tienen productos sin gluten?
+¿Sin lactosa?
+¿Veganos?
+¿Cómo manejan las alergias?
+
+
+⭐ 7. TESTIMONIOS / RESEÑAS
+Objetivo: Generar confianza social
+Secciones:
+7.1 Testimonios Destacados
+
+Cards grandes con:
+
+Foto del cliente (o producto entregado)
+Nombre del cliente
+Calificación (estrellas)
+Testimonio completo
+Producto que compró
+
+
+
+7.2 Galería de Clientes Felices
+
+Grid de fotos de clientes con sus productos
+Permitir filtrar por tipo de ocasión
+
+7.3 Estadísticas
+
+"+500 clientes felices"
+"+1000 tortas entregadas"
+"4.9/5 estrellas en Google"
+
+7.4 CTA
+
+"Sé parte de nuestros clientes felices"
+Botón a catálogo o WhatsApp
+
+
+🎉 8. PROMOCIONES Y OFERTAS
+Objetivo: Incentivar compras y fidelización
+Secciones:
+8.1 Promoción del Mes
+
+Banner grande con la promo destacada
+Condiciones y vigencia
+
+8.2 Combos Especiales
+
+Combo Cumpleaños
+Combo Oficina
+Combo Dulce Sorpresa
+Cada combo con foto, descripción y precio
+
+8.3 Descuentos por Volumen
+
+Tabla de descuentos:
+
+5 docenas de bocaditos: 10% desc
+10 docenas: 15% desc
+Tortas corporativas: precio especial
+
+
+
+8.4 Calendario de Temporada
+
+Promociones por fechas especiales:
+
+San Valentín
+Día de la Madre
+Fiestas Patrias
+Navidad
+Año Nuevo
+
+
+
+8.5 Newsletter
+
+Formulario para suscribirse
+"Recibe promociones exclusivas"
+
+
+🔧 COMPONENTES ADICIONALES
+9.1 Header/Navegación
+
+Logo
+Menú principal:
+
+Inicio
+Catálogo
+Sobre Nosotras
+Promociones
+Contacto
+
+
+Iconos:
+
+WhatsApp (siempre visible)
+Instagram
+Carrito (opcional, si implementan)
+
+
+
+9.2 Footer
+
+Secciones:
+
+Sobre Nosotras (mini descripción)
+Links rápidos (páginas principales)
+Contacto (WhatsApp, correo, redes)
+Horarios de atención
+Zona de entregas
+
+
+Copyright
+Links legales (Políticas de privacidad, Términos)
+
+9.3 WhatsApp Button Flotante
+
+Botón siempre visible en la esquina inferior derecha
+Click = abrir WhatsApp con mensaje pre-llenado:
+
+  "Hola! Me interesa hacer un pedido de [producto]. 
+  ¿Podrían ayudarme?"
+
+Animación de "pulse" para llamar la atención
+
+9.4 Modal de Producto
+
+Reutilizable en todo el sitio
+Aparece al hacer click en cualquier producto
+Incluye botón de WhatsApp específico por producto
